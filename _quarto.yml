@@ -14,6 +14,9 @@ website:
         text: About
       - href: contact.qmd
         text: Contact
+    right:
+      - icon: github
+        href: https://github.com/common-measure
   page-footer: 
     border: true
     background: dark
@@ -26,7 +29,10 @@ website:
         text: Home
       - href: services.qmd
         text: Services
-      - about.qmd
+      - href: about.qmd
+        text: About
+      - href: contact.qmd
+        text: Contact
   favicon: assets/logos/logo.svg
 
 format:
